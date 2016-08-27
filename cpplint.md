@@ -4,7 +4,7 @@
 
 Include CMake module
 
-    include(cmake/cpplint.cmake)
+    include(cmake-modules/cpplint.cmake)
 
 Append each directory with source code files via ````cpplint_add_subdirectory```` function
 
